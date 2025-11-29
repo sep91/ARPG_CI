@@ -1,9 +1,9 @@
 // ==UserScript==
 // @name         크래커 소각기 (ARPG 자동진행)
-// @version      1.0.1
+// @version      1.0.2
 // @description  템퍼몽키로 사용하는 크랙 ARPG 자동진행 확장프로그램.
 // @author       sep91
-// @match        https://*.cracks.co.kr/*
+// @match        https://crack.wrtn.ai/arpg/*
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=cracks.co.kr
 // @downloadURL  https://raw.githubusercontent.com/sep91/ARPG_CI/main/arpg-auto.user.js
 // @updateURL    https://raw.githubusercontent.com/sep91/ARPG_CI/main/arpg-auto.user.js
